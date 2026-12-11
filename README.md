@@ -1,19 +1,22 @@
-# Hey there! 👋
+# Durvesh Gaikwad
 
-I'm Durvesh, a Full Stack Developer based in India.
+**CTO at FireDolphin. I build AI agents in TypeScript.**
 
-I build things with TypeScript, JavaScript, Next.js, and the MERN stack. PostgreSQL and Docker are always somewhere in the mix too.
+I own the production architecture and code for [Microdolphin](https://microdolphin.com), a platform where people build, convert and deploy websites and apps. It is at 350+ users and 200+ projects built.
 
-Right now I'm not chasing frameworks or tutorials — I'm going deep on the fundamentals. Understanding *why* things work, not just *how* to use them. Real projects, real problems, real code.
+I'm also designing a hospital agentic system, now in development: agents do most of the work, staff approve each action, and the scope covers patient WhatsApp messages, calls and patient information.
 
-If an idea makes sense to build, I build it.
+**Stack:** TypeScript · Node.js · PostgreSQL · Redis · Docker · AWS
+**On the AI side:** LLM integration, tool calling, agentic workflows with human approval, streaming generation, deterministic fallbacks
 
----
+**Open to part-time, remote work alongside my degree.**
 
-**Currently:** Building & learning in public  
-**Stack:** TypeScript · JavaScript · Next.js · React · Node.js · Express · MongoDB · PostgreSQL · Docker
+- Portfolio: [codebydurvesh.vercel.app](https://codebydurvesh.vercel.app)
+- LinkedIn: [in/codebydurvesh](https://www.linkedin.com/in/codebydurvesh/)
+- Email: durvesh.gaikwad08@gmail.com
 
----
+### Selected work
 
-📬 Reach me at [durvesh.gaikwad08@gmail.com](mailto:durvesh.gaikwad08@gmail.com)  
-💼 Let's connect on [LinkedIn](https://www.linkedin.com/in/codebydurvesh/)
+- **[vercel-clone](https://github.com/codebydurvesh/vercel-clone)** — microservice-based Vercel clone: GitHub repo uploads, Redis build queue, S3 deployments, subdomain routing.
+- **[stackoverflow-clone](https://github.com/codebydurvesh/stackoverflow-clone)** — Q&A platform with Gemini-powered content moderation on an Express API and Supabase Postgres.
+- **Microdolphin's generation harness** — writes generated code into a project workspace; I added an offline verification gate that cut verification from 225 seconds to 35 cold.
